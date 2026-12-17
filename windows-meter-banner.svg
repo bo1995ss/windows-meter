@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title">
+<title id="title">Windows Meter</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#140d22"/><stop offset="1" stop-color="#351854"/></linearGradient><linearGradient id="ring" x2="1" y2="1"><stop stop-color="#f9ce81"/><stop offset=".48" stop-color="#d78dce"/><stop offset="1" stop-color="#54dfd3"/></linearGradient></defs>
+<rect width="1200" height="440" rx="30" fill="url(#bg)"/><circle cx="920" cy="220" r="170" fill="#251737" stroke="#784a8e" stroke-width="2"/><circle cx="920" cy="220" r="123" fill="none" stroke="#452959" stroke-width="20"/><circle cx="920" cy="220" r="123" fill="none" stroke="url(#ring)" stroke-width="20" stroke-linecap="round" stroke-dasharray="552 221" transform="rotate(146 920 220)"/><path d="M939 137l-67 99h48l-22 69 77-105h-55z" fill="#ffd17d"/><text x="74" y="212" fill="#fff6e8" font-family="Segoe UI,Arial,sans-serif" font-weight="750" font-size="79">Windows Meter</text><text x="78" y="271" fill="#b9f1e8" font-family="Segoe UI,Arial,sans-serif" font-size="26" letter-spacing="2">POWER  /  ENERGY  /  COST</text>
+</svg>
